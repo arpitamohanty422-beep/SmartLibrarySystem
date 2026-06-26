@@ -1,0 +1,6 @@
+streamlit
+pandas
+scikit-learn
+pytesseract
+opencv-python-headless
+joblib
